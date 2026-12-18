@@ -35,18 +35,18 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
   flutter_riverpod: ^2.6.1
-  shelf: ^1.4.2
-  shelf_router: ^1.1.4
-  http: ^1.6.0
+  shelf: ^1.4.3
+  shelf_router: ^1.1.5
+  http: ^1.7.0
   bonsoir: ^7.1.5
   file_picker: ^10.3.10
   path_provider: ^2.1.5
   shared_preferences: ^2.5.6
   device_info_plus: ^12.3.0
-  uuid: ^4.5.2
+  uuid: ^4.7.0
   path: ^1.9.1
   mime: ^2.1.0
-  crypto: ^3.0.7
+  crypto: ^3.0.8
   desktop_drop: ^0.8.4
   receive_sharing_intent: 1.8.1
   cross_file: ^0.3.5+4
